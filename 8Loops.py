@@ -37,6 +37,7 @@ for i in range(n,(n*10)+1,n):
 
 
 #Loops in Strings
+#Using index values
 
 a = "MOUNTAIN"
 
