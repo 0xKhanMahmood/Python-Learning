@@ -121,3 +121,78 @@ else:
 
 
 
+# Question: Accept an integer and Print hello world n times
+
+Z = int(input("Enter your number: "))
+for i in range(Z):
+    print("Hello World")
+
+
+# Question: Print natural number up to n
+n = int(input("Enter your no.: "))
+for i in range(1, n+1):
+    print(i)
+
+
+# Q.: Reverse for loop. Print n to 1
+n = int(input("Enter your number: "))
+for i in range(n, 0, -1):
+    print(i)
+
+
+# Q. Take a number as input and print its table
+X = int(input("Enter table of number you want  : "))
+for i in range(X, X*11, X):
+    print(i)
+
+
+# Q. Find the Sum up to n terms
+n = int(input("Enter your nth term: "))
+sum = 0
+for i in range(1, n+1):
+    sum = sum + i
+#i act as compounding for ex. i = 1 2 3 4, then it will uses each value to add in sum var. one by one
+    
+print(f"the sum of nth tern is {sum}")
+
+
+
+#Q. Factorial of a number
+# n = n x (n-1) x (n-2) x (n-3) x (n-4).....1
+# for ex.-  5! = 5 x 4 x 3 x 2 x 1
+
+n = int(input("Enter your the no. for factorial: "))
+factorial = 1
+for i in range(n, 0, -1):
+    factorial = factorial * i
+
+print(f"the factorial is {factorial}")
+
+
+
+
+#Q.  Print the sum of all even & odd numbers in a range separately
+
+n = int(input("Enter the range for sum of even: "))
+
+EvenSum = 0
+for i in range (2, n+1, 2):
+    print(i)  #it is using to check the even numbers
+    EvenSum = EvenSum + i
+
+print("The of even value is",EvenSum)
+
+
+
+
+#Odd Sum
+n = int(input("Enter the range for sum of Odd no.: "))
+
+OddSum = 0
+for i in range(1, n+1, 2):
+    print(i)
+    OddSum = OddSum + i
+print(f"The sum of the odd value is {OddSum}")
+
+
+
