@@ -196,3 +196,125 @@ print(f"The sum of the odd value is {OddSum}")
 
 
 
+# Another solution for sum Odd and Even in a range
+
+n = int(input("Enter your number: "))
+even = 0
+odd = 0
+for i in range(1, n+1):
+    if i% 2 == 0:
+        even = even + i
+    else:
+        odd = odd + 1
+print(f"the sum of even and odd are {even}, {odd}")
+
+
+
+
+# Print all the factors of a number
+
+n = int(input("Which number factors you want: "))
+
+for i in range(1, n+1):
+    if n%i == 0:
+        print(i)
+
+
+
+
+# Accept a number and check if it a perfect number or not.
+# A number whose sum of factors is equal to the number itself
+# ex. 6 = 1, 2, 3 = 6
+
+n = int(input("Enter your no is perfect or not: "))
+sum = 0
+for i in range(1, n):
+    if n%i == 0:
+        sum = sum + i
+
+if n == sum:
+    print(f"{sum} is a perfect number")
+else:
+    print(f"{n} is not a perfect number")
+
+
+
+
+# Check wether the number is prime or not
+p = int(input("Check whether your no is prime or not: "))
+
+count = 0
+for i in range(1, p+1):
+    if p%i == 0:
+        count = count + 1
+# print(count)
+if count == 2:
+    print("Your Number is a prime number")
+elif count == 1:
+    print("It is not prime nor composite number")
+else:
+    print("It is not a prime number")
+
+
+
+
+# Reverse a string without using in built functions.
+
+A = "Instructor"
+# print(A[::-1]) - This is not solve by for logic
+
+for i in range(len(A)-1, -1, -1):
+    print(A[i])
+
+
+#or 
+
+
+B = ""
+for i in range(len(A)-1, -1, -1):
+    B = B + A[i]
+
+print(B)
+
+
+
+
+
+# Check string is Pallindrome or not
+
+P = input("Enter your word: ")
+Q = ""
+
+for i in range(len(P)-1, -1 , -1):
+    Q = Q + P[i]
+
+if Q == P:
+    print(f"{P} is a Palindrome")
+else:
+    print(f"{P} is not a Palindrome")
+
+
+
+
+# Count all letters, digits, and special symbols from a given
+#string
+#Given: str1 = "P@#yn26at^&i5ve"
+#Expected Outcome:
+#Total counts of chars, digits, and symbols
+#Chars = 8
+#Digits = 3
+#Symbol = 4
+
+
+indexx = "QWRT7185IO785P454AHJKLzcvb51nm<qwedfg!@#$%^)(*&^)"
+char = 0
+number = 0
+specialChar = 0
+for i in indexx:
+    if i.isdigit():
+        number = number + 1
+    elif i.isalpha():
+        char +=1
+    else:
+        specialChar = specialChar + 1
+print(f"The total digits are {number}\nThe total alphabets are {char}\nThe Total Special chracters are {specialChar}")
