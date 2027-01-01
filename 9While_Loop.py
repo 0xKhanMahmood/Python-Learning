@@ -5,68 +5,73 @@ When the condition becomes false, the line immediately after the loop in the pro
 
 """
 
-# #infinite time prints
+#infinite time prints
 
-# infi = 1
+infi = 1
 
-# while infi <= 30:
-#     print("Hello man  I am human CC 9878 kbsjcv" )
-
-
-# # Print somehting X time
-
-# a = 0
-# while a <= 15:
-#     print(a)
-#     a += 3
+while infi <= 30:
+    print("Hello man  I am human CC 9878 kbsjcv" )
 
 
+# Print somehting X time
 
-
-# # Q. Separate each digit of a number and print it on the new line
-
-# a = int(input("Enter your no. "))
-
-# while a > 0:
-#     print(a % 10)
-#     a = a // 10
-
-#     # break
-
-
-# # Q. Accept a number and print its reverse
-
-# a = int(input("Enter your number: "))
-
-# rev = 0
-# while a > 0:
-#     rev = (rev * 10 + a % 10)
-#     a = a // 10
-# print(rev)
+a = 0
+while a <= 15:
+    print(a)
+    a += 3
 
 
 
-# # Q. Accept a number and check if it is a pallindromic number (If number and its reverse are equal?
 
-# a = int(input("Enter your number: "))
-# Copy = a
+# Q. Separate each digit of a number and print it on the new line
 
-# rev = 0
-# while a > 0:
-#     rev = (rev * 10 + a % 10)
-#     a = a // 10
+a = int(input("Enter your no. "))
+
+while a > 0:
+    print(a % 10)
+    a = a // 10
+
+    # break
 
 
-# if Copy == rev:
-#     print(f"{Copy} is a Palindrome number")
-# else:
-#     print(f"{Copy} is not a Palindrome number")
+
+
+# Q. Accept a number and print its reverse
+
+a = int(input("Enter your number: "))
+
+rev = 0
+while a > 0:
+    rev = (rev * 10 + a % 10)
+    a = a // 10
+print(rev)
+
+
+
+
+
+# Q. Accept a number and check if it is a pallindromic number (If number and its reverse are equal?
+
+a = int(input("Enter your number: "))
+Copy = a
+
+rev = 0
+while a > 0:
+    rev = (rev * 10 + a % 10)
+    a = a // 10
+
+
+if Copy == rev:
+    print(f"{Copy} is a Palindrome number")
+else:
+    print(f"{Copy} is not a Palindrome number")
+
 
 
 
 # Create a random number guessing game with python.
 
-import random
+import random 
 
 myNum = int(input("Enter your number: "))
 num = random.randint(1, 10)
@@ -77,3 +82,34 @@ else:
     print(f"My number is {myNum} and computer chooses {num} So\nI Loss")
 
 
+
+
+#Alternate by using while Loop with a bit Complex
+
+import random
+
+randomAI = random.randint(1, 10)
+
+Tries = 0
+
+while True:
+    MyGuess = int(input("Enter your number: "))
+
+    
+
+    if randomAI == MyGuess:
+        Tries += 1
+        print(f"You guessed it correct in {Tries} step")
+        break
+
+    elif randomAI > MyGuess:
+        print("Your Number is smaller than PC one")
+        Tries +=1
+
+    elif randomAI < MyGuess:
+        print("You number is greater than PC one ")
+        Tries +=1
+
+    else:
+        print("You didn't guessed it correct")
+        Tries += 1
